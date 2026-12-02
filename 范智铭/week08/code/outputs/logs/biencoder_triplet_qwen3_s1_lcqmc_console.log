@@ -1,0 +1,17 @@
+设备 cuda  基座 Qwen3-Embedding-0.6B
+loss=triplet  epochs=3  bs=16  len=64  lr=0.0002  lora_r=16
+训练 30000 对 / 验证 8802 对
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]Loading weights:  10%|#         | 32/310 [00:00<00:00, 307.95it/s]Loading weights:  21%|##        | 64/310 [00:00<00:00, 314.46it/s]Loading weights:  37%|###6      | 114/310 [00:00<00:00, 394.45it/s]Loading weights:  50%|####9     | 154/310 [00:00<00:00, 379.89it/s]Loading weights:  62%|######2   | 193/310 [00:00<00:00, 381.78it/s]Loading weights:  75%|#######4  | 232/310 [00:00<00:00, 354.74it/s]Loading weights: 100%|##########| 310/310 [00:00<00:00, 452.01it/s]
+模型: Qwen3BiEncoder  总参数 605.87M  可训练 10.09M (1.666%)
+可训练参数: 10092544
+总步数 1642
+Epoch 1/3 | loss=0.0018 | acc=0.7752 f1w=0.7751 f1pos=0.7799 auc=0.8610 thr=0.83 | 784s
+  ✓ 最优 adapter 已保存 → F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\outputs\checkpoints\biencoder_triplet_qwen3_s1_lcqmc_lora
+Epoch 2/3 | loss=0.0013 | acc=0.7721 f1w=0.7721 f1pos=0.7735 auc=0.8584 thr=0.82 | 761s
+Epoch 3/3 | loss=0.0008 | acc=0.7774 f1w=0.7772 f1pos=0.7842 auc=0.8628 thr=0.80 | 761s
+  ✓ 最优 adapter 已保存 → F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\outputs\checkpoints\biencoder_triplet_qwen3_s1_lcqmc_lora
+
+加载最优 adapter 复评…
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]Loading weights:  12%|#1        | 37/310 [00:00<00:00, 365.47it/s]Loading weights:  24%|##3       | 74/310 [00:00<00:00, 352.14it/s]Loading weights:  35%|###5      | 110/310 [00:00<00:00, 282.61it/s]Loading weights:  45%|####5     | 140/310 [00:00<00:00, 266.58it/s]Loading weights:  55%|#####4    | 170/310 [00:00<00:00, 272.48it/s]Loading weights: 100%|##########| 310/310 [00:00<00:00, 449.59it/s]
+最优 epoch=3 thr=0.80 | acc=0.7774 f1w=0.7772 f1pos=0.7842 auc=0.8628
+  图表已保存 → F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\outputs\figures\biencoder_triplet_qwen3_s1_lcqmc_sim_dist.png

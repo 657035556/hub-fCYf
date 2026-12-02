@@ -1,0 +1,57 @@
+{
+  "method": "cascade_validation",
+  "argv": [
+    "code\\eval\\eval_cascade.py",
+    "--data_file",
+    "afqmc/validation.jsonl",
+    "--ks",
+    "10",
+    "20",
+    "--limit",
+    "1500"
+  ],
+  "args": {
+    "data_file": "afqmc/validation.jsonl",
+    "bi_adapter": "biencoder_infonce_qwen3_lora",
+    "ce_adapter": "crossencoder_qwen3_lora",
+    "ks": [
+      10,
+      20
+    ],
+    "max_length": 128,
+    "ce_batch": 64,
+    "limit": 1500
+  },
+  "env": {
+    "python": "3.12.7",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "time": "2026-12-01 22:12:04",
+    "torch": "2.11.0+cu128",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 3060 Ti",
+    "transformers": "5.24.1"
+  },
+  "runtime_s": 0.05,
+  "metrics": {
+    "lib_size": 1498,
+    "n_query": 1500,
+    "bi_top1": 0.2293,
+    "cascade": {
+      "10": {
+        "recall_at_k": 0.6907,
+        "ce_top1": 0.1447,
+        "ce_calls_per_query": 10,
+        "ce_time_s": 198.0,
+        "ms_ce_per_query": 132.02
+      },
+      "20": {
+        "recall_at_k": 0.806,
+        "ce_top1": 0.128,
+        "ce_calls_per_query": 20,
+        "ce_time_s": 396.6,
+        "ms_ce_per_query": 264.41
+      }
+    },
+    "peak_gpu_mb": 3644.1
+  }
+}

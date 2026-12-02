@@ -1,0 +1,19 @@
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]Loading weights:  15%|#5        | 47/310 [00:00<00:00, 468.67it/s]Loading weights:  30%|###       | 94/310 [00:00<00:00, 385.64it/s]Loading weights:  43%|####3     | 134/310 [00:00<00:00, 347.60it/s]Loading weights:  57%|#####6    | 176/310 [00:00<00:00, 367.52it/s]Loading weights:  71%|#######   | 220/310 [00:00<00:00, 389.36it/s]Loading weights: 100%|##########| 310/310 [00:00<00:00, 472.08it/s]
+encoder = biencoder_infonce_qwen3_lora
+建库完成 120 条  shape=(120, 1024)  用时 0.6s
+{
+  "recall@1": 0.7167,
+  "recall@5": 0.9306,
+  "recall@10": 0.9722,
+  "mrr@10": 0.8083,
+  "top1_acc": 0.7167,
+  "n": 360,
+  "threshold": 0.42,
+  "gold_score_passed": 0.8889,
+  "false_hit_rate": 0.55,
+  "null_n": 40,
+  "ms_encode_per_query": 1.898,
+  "ms_search_per_query": 0.002,
+  "lib_size": 120,
+  "peak_gpu_mb": 1327.2
+}

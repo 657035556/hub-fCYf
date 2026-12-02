@@ -1,0 +1,19 @@
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]Loading weights:  10%|#         | 31/310 [00:00<00:00, 300.25it/s]Loading weights:  22%|##1       | 67/310 [00:00<00:00, 330.45it/s]Loading weights:  33%|###2      | 101/310 [00:00<00:00, 311.69it/s]Loading weights:  45%|####5     | 140/310 [00:00<00:00, 338.37it/s]Loading weights:  56%|#####6    | 175/310 [00:00<00:00, 328.21it/s]Loading weights:  69%|######9   | 214/310 [00:00<00:00, 347.74it/s]Loading weights:  80%|########  | 249/310 [00:00<00:00, 337.44it/s]Loading weights: 100%|##########| 310/310 [00:00<00:00, 396.48it/s]
+encoder = biencoder_triplet_qwen3_lora
+建库完成 120 条  shape=(120, 1024)  用时 0.8s
+{
+  "recall@1": 0.725,
+  "recall@5": 0.9361,
+  "recall@10": 0.9833,
+  "mrr@10": 0.8181,
+  "top1_acc": 0.725,
+  "n": 360,
+  "threshold": 0.34,
+  "gold_score_passed": 0.9139,
+  "false_hit_rate": 0.65,
+  "null_n": 40,
+  "ms_encode_per_query": 2.58,
+  "ms_search_per_query": 0.001,
+  "lib_size": 120,
+  "peak_gpu_mb": 1327.2
+}

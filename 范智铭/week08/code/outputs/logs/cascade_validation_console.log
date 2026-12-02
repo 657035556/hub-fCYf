@@ -1,0 +1,22 @@
+{
+  "lib_size": 1498,
+  "n_query": 1500,
+  "bi_top1": 0.2293,
+  "cascade": {
+    "10": {
+      "recall_at_k": 0.6907,
+      "ce_top1": 0.1447,
+      "ce_calls_per_query": 10,
+      "ce_time_s": 198.0,
+      "ms_ce_per_query": 132.02
+    },
+    "20": {
+      "recall_at_k": 0.806,
+      "ce_top1": 0.128,
+      "ce_calls_per_query": 20,
+      "ce_time_s": 396.6,
+      "ms_ce_per_query": 264.41
+    }
+  },
+  "peak_gpu_mb": 3644.1
+}

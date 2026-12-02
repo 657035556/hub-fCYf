@@ -1,0 +1,16 @@
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]Loading weights:  12%|#1        | 36/310 [00:00<00:00, 346.71it/s]Loading weights:  25%|##5       | 78/310 [00:00<00:00, 384.81it/s]Loading weights:  38%|###7      | 117/310 [00:00<00:00, 303.55it/s]Loading weights:  48%|####8     | 149/310 [00:00<00:00, 288.88it/s]Loading weights:  58%|#####7    | 179/310 [00:00<00:00, 278.72it/s]Loading weights:  67%|######7   | 208/310 [00:00<00:00, 277.70it/s]Loading weights: 100%|##########| 310/310 [00:00<00:00, 427.91it/s]
+{
+  "accuracy": 0.7734,
+  "f1_weighted": 0.773,
+  "f1_pos": 0.7848,
+  "auc": 0.8561,
+  "threshold": 0.52,
+  "sim_pos_mean": 0.6534,
+  "sim_neg_mean": 0.3987,
+  "sim_pos_median": 0.6685,
+  "sim_neg_median": 0.395,
+  "separation": 0.2734,
+  "n": 8620,
+  "peak_gpu_mb": 1826.1
+}
+  图表已保存 → F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\outputs\figures\biencoder_qwen3_e5_infonce_bq_sim_dist.png

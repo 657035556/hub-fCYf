@@ -1,0 +1,14 @@
+设备 cuda  基座 Qwen3-Embedding-0.6B
+loss=triplet  epochs=1  bs=32  len=64  lr=0.0002  lora_r=16
+训练 400 对 / 验证 4316 对
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]Loading weights:  16%|#6        | 51/310 [00:00<00:00, 475.52it/s]Loading weights:  32%|###1      | 99/310 [00:00<00:00, 420.98it/s]Loading weights:  46%|####6     | 144/310 [00:00<00:00, 424.73it/s]Loading weights:  60%|######    | 187/310 [00:00<00:00, 369.62it/s]Loading weights:  73%|#######2  | 225/310 [00:00<00:00, 365.16it/s]Loading weights: 100%|##########| 310/310 [00:00<00:00, 473.69it/s]
+模型: Qwen3BiEncoder  总参数 605.87M  可训练 10.09M (1.666%)
+可训练参数: 10092544
+总步数 6
+Epoch 1/1 | loss=0.1657 | acc=0.6823 f1w=0.6813 f1pos=0.4817 auc=0.7182 thr=0.67 | 30s
+  ✓ 最优 adapter 已保存 → F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\outputs\checkpoints\biencoder_triplet_qwen3_smoke_lora
+
+加载最优 adapter 复评…
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]Loading weights:  11%|#         | 34/310 [00:00<00:00, 338.82it/s]Loading weights:  22%|##1       | 68/310 [00:00<00:00, 338.91it/s]Loading weights:  33%|###2      | 102/310 [00:00<00:00, 329.18it/s]Loading weights:  45%|####5     | 141/310 [00:00<00:00, 345.58it/s]Loading weights:  58%|#####7    | 179/310 [00:00<00:00, 350.49it/s]Loading weights:  69%|######9   | 215/310 [00:00<00:00, 344.15it/s]Loading weights: 100%|##########| 310/310 [00:00<00:00, 447.22it/s]
+最优 epoch=1 thr=0.67 | acc=0.6823 f1w=0.6813 f1pos=0.4817 auc=0.7182
+  图表已保存 → F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\outputs\figures\biencoder_triplet_qwen3_smoke_sim_dist.png

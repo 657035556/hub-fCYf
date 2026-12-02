@@ -1,0 +1,52 @@
+{
+  "method": "biencoder_qwen3_e5_infonce",
+  "argv": [
+    "F:\\八斗AI学习\\2026下半年正课\\作业\\hub-fCYf\\范智铭\\week08\\code\\eval\\eval_qwen3.py",
+    "--mode",
+    "biencoder",
+    "--adapter",
+    "F:\\八斗AI学习\\2026下半年正课\\作业\\hub-fCYf\\范智铭\\week08\\code\\outputs\\checkpoints\\biencoder_infonce_qwen3_lora",
+    "--data_file",
+    "afqmc/validation.jsonl",
+    "--tag",
+    "e5_infonce"
+  ],
+  "args": {
+    "mode": "biencoder",
+    "adapter": "F:\\八斗AI学习\\2026下半年正课\\作业\\hub-fCYf\\范智铭\\week08\\code\\outputs\\checkpoints\\biencoder_infonce_qwen3_lora",
+    "model_dir": "",
+    "data_file": "afqmc/validation.jsonl",
+    "prompt_mode": "none",
+    "max_length": 64,
+    "batch_size": 64,
+    "sep": "\n",
+    "threshold": null,
+    "limit": 0,
+    "plot": 1,
+    "tag": "e5_infonce"
+  },
+  "env": {
+    "python": "3.12.7",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "time": "2026-12-01 21:22:21",
+    "torch": "2.11.0+cu128",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 3060 Ti",
+    "transformers": "5.24.1"
+  },
+  "runtime_s": 62.76,
+  "metrics": {
+    "accuracy": 0.7185,
+    "f1_weighted": 0.7189,
+    "f1_pos": 0.5482,
+    "auc": 0.7647,
+    "threshold": 0.73,
+    "sim_pos_mean": 0.7313,
+    "sim_neg_mean": 0.5743,
+    "sim_pos_median": 0.7455,
+    "sim_neg_median": 0.5869,
+    "separation": 0.1586,
+    "n": 4316,
+    "peak_gpu_mb": 1826.1
+  }
+}

@@ -1,0 +1,26 @@
+﻿
+[17:44:30] === 全量训练重启（bs=16 + grad_accum=2）===
+[17:44:30] E2 cosine 开始
+python : W1201 17:44:39.476000 35556 torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are cur
+rently not supported in Windows or MacOs.
+所在位置 行:9 字符: 1
++ python code\biencoder\train_qwen3.py --loss cosine --epochs 3 2>&1 |  ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (W1201 17:44:39....ndows or MacOs.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+设备 cuda  基座 Qwen3-Embedding-0.6B
+loss=cosine  epochs=3  bs=16  len=64  lr=0.0002  lora_r=16
+训练 34334 对 / 验证 4316 对
+
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]
+Loading weights:  12%|#2        | 38/310 [00:00<00:00, 374.75it/s]
+Loading weights:  25%|##4       | 77/310 [00:00<00:00, 380.78it/s]
+Loading weights:  40%|###9      | 123/310 [00:00<00:00, 408.54it/s]
+Loading weights:  53%|#####2    | 164/310 [00:00<00:00, 400.83it/s]
+Loading weights:  66%|######6   | 205/310 [00:00<00:00, 353.62it/s]
+Loading weights: 100%|##########| 310/310 [00:00<00:00, 485.36it/s]
+C:\Users\65703\AppData\Roaming\Python\Python312\site-packages\torch\nn\modules\module.py:1370: UserWarning: expandable_
+segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\c10/cu
+da/CUDAAllocatorConfig.h:39.)
+  return t.to(

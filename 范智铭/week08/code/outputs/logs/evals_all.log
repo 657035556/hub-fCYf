@@ -1,0 +1,239 @@
+﻿
+[21:21:09] >>> E5_infonce_afqmc
+python.exe : W1201 21:21:22.645000 36972 torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are
+ currently not supported in Windows or MacOs.
+所在位置 F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\run_evals.ps1:26 字符: 5
++     & python @argv *>&1 | Out-File -FilePath $LOG -Append -Encoding U ...
++     ~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (W1201 21:21:22....ndows or MacOs.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+数据 afqmc/validation.jsonl  4316 对  正例率 0.310
+模式 biencoder  基座 Qwen3-Embedding-0.6B  prompt=none
+
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]
+Loading weights:  10%|#         | 31/310 [00:00<00:00, 279.90it/s]
+Loading weights:  21%|##        | 65/310 [00:00<00:00, 302.24it/s]
+Loading weights:  44%|####4     | 137/310 [00:00<00:00, 451.58it/s]
+Loading weights:  59%|#####8    | 182/310 [00:00<00:00, 387.26it/s]
+Loading weights:  72%|#######1  | 222/310 [00:00<00:00, 334.85it/s]
+Loading weights: 100%|##########| 310/310 [00:00<00:00, 429.39it/s]
+{
+  "accuracy": 0.7185,
+  "f1_weighted": 0.7189,
+  "f1_pos": 0.5482,
+  "auc": 0.7647,
+  "threshold": 0.73,
+  "sim_pos_mean": 0.7313,
+  "sim_neg_mean": 0.5743,
+  "sim_pos_median": 0.7455,
+  "sim_neg_median": 0.5869,
+  "separation": 0.1586,
+  "n": 4316,
+  "peak_gpu_mb": 1826.1
+}
+  图表已保存 → F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\outputs\figures\biencoder_qwen3_e5_infonce_sim_dist.png
+[log] 评测结果 → outputs\logs\biencoder_qwen3_e5_infonce_eval.json
+[log] 控制台日志 → outputs\logs\biencoder_qwen3_e5_infonce_console.log
+[21:22:22] <<< E5_infonce_afqmc exit=0
+[21:22:22] >>> E5_triplet_afqmc
+python.exe : W1201 21:22:35.765000 852 torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are c
+urrently not supported in Windows or MacOs.
+所在位置 F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\run_evals.ps1:26 字符: 5
++     & python @argv *>&1 | Out-File -FilePath $LOG -Append -Encoding U ...
++     ~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (W1201 21:22:35....ndows or MacOs.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+数据 afqmc/validation.jsonl  4316 对  正例率 0.310
+模式 biencoder  基座 Qwen3-Embedding-0.6B  prompt=none
+
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]
+Loading weights:  14%|#3        | 42/310 [00:00<00:00, 402.90it/s]
+Loading weights:  27%|##6       | 83/310 [00:00<00:00, 331.36it/s]
+Loading weights:  49%|####9     | 152/310 [00:00<00:00, 451.31it/s]
+Loading weights:  64%|######4   | 199/310 [00:00<00:00, 411.10it/s]
+Loading weights:  78%|#######8  | 242/310 [00:00<00:00, 410.31it/s]
+Loading weights:  92%|#########1| 284/310 [00:00<00:00, 397.78it/s]
+Loading weights: 100%|##########| 310/310 [00:00<00:00, 437.00it/s]
+{
+  "accuracy": 0.7148,
+  "f1_weighted": 0.7218,
+  "f1_pos": 0.5879,
+  "auc": 0.7708,
+  "threshold": 0.7,
+  "sim_pos_mean": 0.7341,
+  "sim_neg_mean": 0.5179,
+  "sim_pos_median": 0.7631,
+  "sim_neg_median": 0.5291,
+  "separation": 0.2339,
+  "n": 4316,
+  "peak_gpu_mb": 1826.1
+}
+  图表已保存 → F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\outputs\figures\biencoder_qwen3_e5_triplet_sim_dist.png
+[log] 评测结果 → outputs\logs\biencoder_qwen3_e5_triplet_eval.json
+[log] 控制台日志 → outputs\logs\biencoder_qwen3_e5_triplet_console.log
+[21:23:36] <<< E5_triplet_afqmc exit=0
+[21:23:36] >>> E5_cosine_afqmc
+python.exe : W1201 21:23:49.170000 33000 torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are
+ currently not supported in Windows or MacOs.
+所在位置 F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\run_evals.ps1:26 字符: 5
++     & python @argv *>&1 | Out-File -FilePath $LOG -Append -Encoding U ...
++     ~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (W1201 21:23:49....ndows or MacOs.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+数据 afqmc/validation.jsonl  4316 对  正例率 0.310
+模式 biencoder  基座 Qwen3-Embedding-0.6B  prompt=none
+
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]
+Loading weights:  15%|#4        | 46/310 [00:00<00:00, 454.47it/s]
+Loading weights:  30%|##9       | 92/310 [00:00<00:00, 430.62it/s]
+Loading weights:  44%|####3     | 136/310 [00:00<00:00, 333.15it/s]
+Loading weights:  56%|#####6    | 175/310 [00:00<00:00, 337.78it/s]
+Loading weights:  68%|######8   | 211/310 [00:00<00:00, 312.17it/s]
+Loading weights: 100%|##########| 310/310 [00:00<00:00, 442.65it/s]
+{
+  "accuracy": 0.6953,
+  "f1_weighted": 0.6909,
+  "f1_pos": 0.4841,
+  "auc": 0.7102,
+  "threshold": 0.45,
+  "sim_pos_mean": 0.4446,
+  "sim_neg_mean": 0.3507,
+  "sim_pos_median": 0.4344,
+  "sim_neg_median": 0.3321,
+  "separation": 0.1022,
+  "n": 4316,
+  "peak_gpu_mb": 1826.1
+}
+  图表已保存 → F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\outputs\figures\biencoder_qwen3_e5_cosine_sim_dist.png
+[log] 评测结果 → outputs\logs\biencoder_qwen3_e5_cosine_eval.json
+[log] 控制台日志 → outputs\logs\biencoder_qwen3_e5_cosine_console.log
+[21:24:49] <<< E5_cosine_afqmc exit=0
+[21:24:49] >>> E4_cross_afqmc
+python.exe : W1201 21:25:02.144000 39832 torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are
+ currently not supported in Windows or MacOs.
+所在位置 F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\run_evals.ps1:26 字符: 5
++     & python @argv *>&1 | Out-File -FilePath $LOG -Append -Encoding U ...
++     ~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (W1201 21:25:02....ndows or MacOs.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+数据 afqmc/validation.jsonl  4316 对  正例率 0.310
+模式 crossencoder  基座 Qwen3-Embedding-0.6B  prompt=none
+
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]
+Loading weights:   8%|8         | 26/310 [00:00<00:01, 256.42it/s]
+Loading weights:  21%|##        | 65/310 [00:00<00:00, 328.12it/s]
+Loading weights:  33%|###2      | 102/310 [00:00<00:00, 346.37it/s]
+Loading weights:  44%|####4     | 137/310 [00:00<00:00, 319.76it/s]
+Loading weights:  55%|#####5    | 171/310 [00:00<00:00, 324.93it/s]
+Loading weights:  66%|######5   | 204/310 [00:00<00:00, 319.90it/s]
+Loading weights: 100%|##########| 310/310 [00:00<00:00, 438.92it/s]
+{
+  "accuracy": 0.7437,
+  "f1_weighted": 0.743,
+  "f1_pos": 0.5826,
+  "n": 4316,
+  "peak_gpu_mb": 1826.3
+}
+[log] 评测结果 → outputs\logs\crossencoder_qwen3_e4_afqmc_eval.json
+[log] 控制台日志 → outputs\logs\crossencoder_qwen3_e4_afqmc_console.log
+[21:25:34] <<< E4_cross_afqmc exit=0
+[21:25:34] >>> E5_infonce_on_bqtest
+python.exe : W1201 21:25:46.745000 36248 torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are
+ currently not supported in Windows or MacOs.
+所在位置 F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\run_evals.ps1:26 字符: 5
++     & python @argv *>&1 | Out-File -FilePath $LOG -Append -Encoding U ...
++     ~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (W1201 21:25:46....ndows or MacOs.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+数据 bq_corpus/test.jsonl  8620 对  正例率 0.508
+模式 biencoder  基座 Qwen3-Embedding-0.6B  prompt=none
+
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]
+Loading weights:  12%|#1        | 36/310 [00:00<00:00, 346.71it/s]
+Loading weights:  25%|##5       | 78/310 [00:00<00:00, 384.81it/s]
+Loading weights:  38%|###7      | 117/310 [00:00<00:00, 303.55it/s]
+Loading weights:  48%|####8     | 149/310 [00:00<00:00, 288.88it/s]
+Loading weights:  58%|#####7    | 179/310 [00:00<00:00, 278.72it/s]
+Loading weights:  67%|######7   | 208/310 [00:00<00:00, 277.70it/s]
+Loading weights: 100%|##########| 310/310 [00:00<00:00, 427.91it/s]
+{
+  "accuracy": 0.7734,
+  "f1_weighted": 0.773,
+  "f1_pos": 0.7848,
+  "auc": 0.8561,
+  "threshold": 0.52,
+  "sim_pos_mean": 0.6534,
+  "sim_neg_mean": 0.3987,
+  "sim_pos_median": 0.6685,
+  "sim_neg_median": 0.395,
+  "separation": 0.2734,
+  "n": 8620,
+  "peak_gpu_mb": 1826.1
+}
+  图表已保存 → F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\outputs\figures\biencoder_qwen3_e5_infonce_bq_sim_dist.png
+[log] 评测结果 → outputs\logs\biencoder_qwen3_e5_infonce_bq_eval.json
+[log] 控制台日志 → outputs\logs\biencoder_qwen3_e5_infonce_bq_console.log
+[21:27:42] <<< E5_infonce_on_bqtest exit=0
+[21:27:42] >>> E4_cross_on_bqtest
+python.exe : W1201 21:27:54.852000 15268 torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are
+ currently not supported in Windows or MacOs.
+所在位置 F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\run_evals.ps1:26 字符: 5
++     & python @argv *>&1 | Out-File -FilePath $LOG -Append -Encoding U ...
++     ~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (W1201 21:27:54....ndows or MacOs.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+数据 bq_corpus/test.jsonl  8620 对  正例率 0.508
+模式 crossencoder  基座 Qwen3-Embedding-0.6B  prompt=none
+
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]
+Loading weights:  14%|#3        | 42/310 [00:00<00:00, 412.41it/s]
+Loading weights:  27%|##7       | 85/310 [00:00<00:00, 418.08it/s]
+Loading weights:  42%|####1     | 129/310 [00:00<00:00, 417.70it/s]
+Loading weights:  55%|#####5    | 171/310 [00:00<00:00, 393.08it/s]
+Loading weights:  70%|#######   | 217/310 [00:00<00:00, 415.61it/s]
+Loading weights:  84%|########3 | 259/310 [00:00<00:00, 410.67it/s]
+Loading weights: 100%|##########| 310/310 [00:00<00:00, 470.77it/s]
+{
+  "accuracy": 0.6855,
+  "f1_weighted": 0.6681,
+  "f1_pos": 0.5962,
+  "n": 8620,
+  "peak_gpu_mb": 1826.3
+}
+[log] 评测结果 → outputs\logs\crossencoder_qwen3_e4_cross_bq_eval.json
+[log] 控制台日志 → outputs\logs\crossencoder_qwen3_e4_cross_bq_console.log
+[21:28:54] <<< E4_cross_on_bqtest exit=0
+[21:28:54] >>> E6_cascade_afqmc
+python.exe : W1201 21:29:04.034000 37424 torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are
+ currently not supported in Windows or MacOs.
+所在位置 F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\run_evals.ps1:26 字符: 5
++     & python @argv *>&1 | Out-File -FilePath $LOG -Append -Encoding U ...
++     ~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (W1201 21:29:04....ndows or MacOs.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+库 4313 条（sentence2 去重）  query 4316 条
+
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]
+Loading weights:  15%|█▍        | 45/310 [00:00<00:00, 441.54it/s]
+Loading weights:  30%|███       | 94/310 [00:00<00:00, 452.86it/s]
+Loading weights:  45%|████▌     | 140/310 [00:00<00:00, 336.55it/s]
+Loading weights:  57%|█████▋    | 177/310 [00:00<00:00, 311.71it/s]
+Loading weights:  70%|███████   | 218/310 [00:00<00:00, 337.42it/s]
+Loading weights:  83%|████████▎ | 256/310 [00:00<00:00, 347.40it/s]
+Loading weights: 100%|██████████| 310/310 [00:00<00:00, 412.11it/s]
+
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]
+Loading weights:  13%|█▎        | 39/310 [00:00<00:00, 339.29it/s]
+Loading weights:  24%|██▎       | 73/310 [00:00<00:00, 309.17it/s]
+Loading weights:  38%|███▊      | 117/310 [00:00<00:00, 359.75it/s]
+Loading weights:  52%|█████▏    | 160/310 [00:00<00:00, 367.71it/s]
+Loading weights:  64%|██████▎   | 197/310 [00:00<00:00, 365.76it/s]
+Loading weights:  80%|████████  | 248/310 [00:00<00:00, 407.34it/s]
+Loading weights: 100%|██████████| 310/310 [00:00<00:00, 464.18it/s]

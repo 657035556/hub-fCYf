@@ -1,0 +1,23 @@
+﻿
+[19:11:49] === v3 训练：InfoNCE / Triplet / CrossEncoder ===
+[19:11:49] E2b infonce
+python : W1201 19:11:58.432000 38376 torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are cur
+rently not supported in Windows or MacOs.
+所在位置 行:8 字符: 1
++ python code\biencoder\train_qwen3.py --loss infonce --epochs 3 2>&1 | ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (W1201 19:11:58....ndows or MacOs.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+设备 cuda  基座 Qwen3-Embedding-0.6B
+loss=infonce  epochs=3  bs=16  len=64  lr=0.0002  lora_r=16
+训练 34334 对 / 验证 4316 对
+
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]
+Loading weights:   7%|7         | 22/310 [00:00<00:01, 214.00it/s]
+Loading weights:  18%|#8        | 56/310 [00:00<00:00, 279.40it/s]
+Loading weights:  40%|####      | 125/310 [00:00<00:00, 431.07it/s]
+Loading weights:  54%|#####4    | 168/310 [00:00<00:00, 386.03it/s]
+Loading weights:  67%|######6   | 207/310 [00:00<00:00, 350.59it/s]
+Loading weights:  78%|#######8  | 243/310 [00:00<00:00, 345.83it/s]
+Loading weights: 100%|##########| 310/310 [00:00<00:00, 423.43it/s]

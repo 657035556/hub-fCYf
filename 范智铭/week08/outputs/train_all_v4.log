@@ -1,0 +1,141 @@
+﻿
+[19:21:26] === v4 串行训练（确认无并发）===
+[19:21:26] E2b infonce
+python : W1201 19:21:35.887000 36484 torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are cur
+rently not supported in Windows or MacOs.
+所在位置 行:9 字符: 1
++ python code\biencoder\train_qwen3.py --loss infonce --epochs 3 2>&1 | ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (W1201 19:21:35....ndows or MacOs.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+设备 cuda  基座 Qwen3-Embedding-0.6B
+loss=infonce  epochs=3  bs=16  len=64  lr=0.0002  lora_r=16
+训练 34334 对 / 验证 4316 对
+
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]
+Loading weights:   8%|8         | 25/310 [00:00<00:01, 224.26it/s]
+Loading weights:  15%|#5        | 48/310 [00:00<00:01, 221.37it/s]
+Loading weights:  25%|##5       | 79/310 [00:00<00:00, 249.94it/s]
+Loading weights:  40%|####      | 125/310 [00:00<00:00, 321.71it/s]
+Loading weights:  52%|#####1    | 161/310 [00:00<00:00, 331.48it/s]
+Loading weights:  63%|######2   | 195/310 [00:00<00:00, 320.11it/s]
+Loading weights: 100%|##########| 310/310 [00:00<00:00, 433.89it/s]
+模型: Qwen3BiEncoder  总参数 605.87M  可训练 10.09M (1.666%)
+可训练参数: 10092544
+总步数 990
+Epoch 1/3 | loss=0.1370 | acc=0.7090 f1w=0.7137 f1pos=0.5605 auc=0.7584 thr=0.74 | 442s
+  ✓ 最优 adapter 已保存 → F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\outputs\checkpoints\biencoder_infonce_qwen3_lora
+Epoch 2/3 | loss=0.0902 | acc=0.7185 f1w=0.7189 f1pos=0.5482 auc=0.7646 thr=0.73 | 443s
+  ✓ 最优 adapter 已保存 → F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\outputs\checkpoints\biencoder_infonce_qwen3_lora
+Epoch 3/3 | loss=0.0758 | acc=0.7132 f1w=0.7172 f1pos=0.5629 auc=0.7642 thr=0.74 | 441s
+
+加载最优 adapter 复评…
+
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]
+Loading weights:  15%|#4        | 45/310 [00:00<00:00, 448.90it/s]
+Loading weights:  29%|##9       | 90/310 [00:00<00:00, 350.88it/s]
+Loading weights:  41%|####      | 127/310 [00:00<00:00, 345.13it/s]
+Loading weights:  53%|#####3    | 165/310 [00:00<00:00, 350.94it/s]
+Loading weights:  67%|######6   | 207/310 [00:00<00:00, 369.82it/s]
+Loading weights:  79%|#######9  | 245/310 [00:00<00:00, 370.96it/s]
+Loading weights: 100%|##########| 310/310 [00:00<00:00, 454.13it/s]
+最优 epoch=2 thr=0.73 | acc=0.7185 f1w=0.7189 f1pos=0.5482 auc=0.7646
+  图表已保存 → F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\outputs\figures\biencoder_infonce_qwen3_sim_dist.png
+[log] 训练总结 → outputs\logs\biencoder_infonce_qwen3_train.json
+[log] 逐步曲线 → outputs\logs\biencoder_infonce_qwen3_steps.jsonl
+[log] 控制台日志 → outputs\logs\biencoder_infonce_qwen3_console.log
+
+完成。日志 → F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\outputs\logs
+[19:44:56] E2b done exit=0 ; E3 triplet
+python : W1201 19:45:04.774000 35164 torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are cur
+rently not supported in Windows or MacOs.
+所在位置 行:11 字符: 1
++ python code\biencoder\train_qwen3.py --loss triplet --epochs 3 2>&1 | ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (W1201 19:45:04....ndows or MacOs.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+设备 cuda  基座 Qwen3-Embedding-0.6B
+loss=triplet  epochs=3  bs=16  len=64  lr=0.0002  lora_r=16
+训练 34334 对 / 验证 4316 对
+
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]
+Loading weights:  13%|#3        | 41/310 [00:00<00:00, 387.33it/s]
+Loading weights:  26%|##5       | 80/310 [00:00<00:00, 326.08it/s]
+Loading weights:  41%|####      | 126/310 [00:00<00:00, 379.28it/s]
+Loading weights:  53%|#####3    | 165/310 [00:00<00:00, 377.15it/s]
+Loading weights:  66%|######5   | 204/310 [00:00<00:00, 379.10it/s]
+Loading weights:  79%|#######9  | 245/310 [00:00<00:00, 383.58it/s]
+Loading weights: 100%|##########| 310/310 [00:00<00:00, 442.77it/s]
+模型: Qwen3BiEncoder  总参数 605.87M  可训练 10.09M (1.666%)
+可训练参数: 10092544
+总步数 990
+Epoch 1/3 | loss=0.0591 | acc=0.7148 f1w=0.7165 f1pos=0.5506 auc=0.7584 thr=0.75 | 444s
+  ✓ 最优 adapter 已保存 → F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\outputs\checkpoints\biencoder_triplet_qwen3_lora
+Epoch 2/3 | loss=0.0382 | acc=0.7120 f1w=0.7191 f1pos=0.5844 auc=0.7672 thr=0.71 | 443s
+  ✓ 最优 adapter 已保存 → F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\outputs\checkpoints\biencoder_triplet_qwen3_lora
+Epoch 3/3 | loss=0.0313 | acc=0.7199 f1w=0.7229 f1pos=0.5671 auc=0.7710 thr=0.73 | 443s
+  ✓ 最优 adapter 已保存 → F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\outputs\checkpoints\biencoder_triplet_qwen3_lora
+
+加载最优 adapter 复评…
+
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]
+Loading weights:  14%|#4        | 44/310 [00:00<00:00, 420.11it/s]
+Loading weights:  28%|##8       | 87/310 [00:00<00:00, 355.13it/s]
+Loading weights:  40%|####      | 124/310 [00:00<00:00, 331.65it/s]
+Loading weights:  51%|#####     | 158/310 [00:00<00:00, 315.42it/s]
+Loading weights:  61%|######1   | 190/310 [00:00<00:00, 282.60it/s]
+Loading weights:  71%|#######   | 219/310 [00:00<00:00, 284.14it/s]
+Loading weights: 100%|##########| 310/310 [00:00<00:00, 401.36it/s]
+最优 epoch=3 thr=0.73 | acc=0.7199 f1w=0.7229 f1pos=0.5671 auc=0.7710
+  图表已保存 → F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\outputs\figures\biencoder_triplet_qwen3_sim_dist.png
+[log] 训练总结 → outputs\logs\biencoder_triplet_qwen3_train.json
+[log] 逐步曲线 → outputs\logs\biencoder_triplet_qwen3_steps.jsonl
+[log] 控制台日志 → outputs\logs\biencoder_triplet_qwen3_console.log
+
+完成。日志 → F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\outputs\logs
+[20:08:29] E3 done exit=0 ; E4 crossencoder
+python : W1201 20:08:38.189000 6192 torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are curr
+ently not supported in Windows or MacOs.
+所在位置 行:13 字符: 1
++ python code\crossencoder\train_qwen3.py --epochs 3 2>&1 | Out-File -F ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (W1201 20:08:38....ndows or MacOs.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+设备 cuda  基座 Qwen3-Embedding-0.6B  拼接符='\n'
+训练 34334 对 / 验证 4316 对
+
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]
+Loading weights:  13%|#2        | 40/310 [00:00<00:00, 364.02it/s]
+Loading weights:  28%|##8       | 88/310 [00:00<00:00, 396.23it/s]
+Loading weights:  41%|####1     | 128/310 [00:00<00:00, 355.37it/s]
+Loading weights:  54%|#####3    | 167/310 [00:00<00:00, 357.57it/s]
+Loading weights:  65%|######5   | 203/310 [00:00<00:00, 353.87it/s]
+Loading weights:  77%|#######7  | 239/310 [00:00<00:00, 347.11it/s]
+Loading weights: 100%|##########| 310/310 [00:00<00:00, 434.11it/s]
+模型: Qwen3CrossEncoder  总参数 605.87M  可训练 10.09M (1.666%)
+总步数 6435
+Epoch 1/3 | loss=0.6081 | acc=0.7090 f1w=0.7109 f1pos=0.5423 | 1174s
+  ✓ 最优 adapter+分类头已保存 → F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\outputs\checkpoints\crossencoder_qwen3_lora
+Epoch 2/3 | loss=0.4938 | acc=0.7412 f1w=0.7323 f1pos=0.5359 | 1138s
+  ✓ 最优 adapter+分类头已保存 → F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\outputs\checkpoints\crossencoder_qwen3_lora
+Epoch 3/3 | loss=0.3632 | acc=0.7437 f1w=0.7429 f1pos=0.5820 | 1081s
+  ✓ 最优 adapter+分类头已保存 → F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\outputs\checkpoints\crossencoder_qwen3_lora
+
+加载最优 checkpoint 复评…
+
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]
+Loading weights:  13%|#2        | 40/310 [00:00<00:00, 387.49it/s]
+Loading weights:  25%|##5       | 79/310 [00:00<00:00, 336.51it/s]
+Loading weights:  37%|###6      | 114/310 [00:00<00:00, 313.61it/s]
+Loading weights:  49%|####9     | 153/310 [00:00<00:00, 338.57it/s]
+Loading weights:  61%|######    | 188/310 [00:00<00:00, 323.15it/s]
+Loading weights: 100%|##########| 310/310 [00:00<00:00, 467.17it/s]
+最优 epoch=3 | acc=0.7437 f1w=0.7429 f1pos=0.5820
+[log] 训练总结 → outputs\logs\crossencoder_qwen3_train.json
+[log] 逐步曲线 → outputs\logs\crossencoder_qwen3_steps.jsonl
+[log] 控制台日志 → outputs\logs\crossencoder_qwen3_console.log
+完成。日志 → F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\outputs\logs
+[21:06:14] E4 done exit=0 ; ALL DONE

@@ -1,0 +1,22 @@
+﻿
+[18:14:28] === 全量训练(固定padding/无pin) bs=16 accum=2 ===
+[18:14:28] E2 cosine
+python : W1201 18:14:38.518000 33928 torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are cur
+rently not supported in Windows or MacOs.
+所在位置 行:8 字符: 1
++ python code\biencoder\train_qwen3.py --loss cosine --epochs 3 2>&1 |  ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (W1201 18:14:38....ndows or MacOs.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+设备 cuda  基座 Qwen3-Embedding-0.6B
+loss=cosine  epochs=3  bs=16  len=64  lr=0.0002  lora_r=16
+训练 34334 对 / 验证 4316 对
+
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]
+Loading weights:  16%|#5        | 49/310 [00:00<00:00, 488.58it/s]
+Loading weights:  32%|###1      | 98/310 [00:00<00:00, 468.81it/s]
+Loading weights:  47%|####6     | 145/310 [00:00<00:00, 335.74it/s]
+Loading weights:  59%|#####8    | 182/310 [00:00<00:00, 341.10it/s]
+Loading weights:  71%|#######   | 219/310 [00:00<00:00, 320.38it/s]
+Loading weights: 100%|##########| 310/310 [00:00<00:00, 424.90it/s]

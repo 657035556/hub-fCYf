@@ -1,0 +1,17 @@
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]Loading weights:  12%|#1        | 36/310 [00:00<00:00, 357.44it/s]Loading weights:  23%|##3       | 72/310 [00:00<00:00, 318.21it/s]Loading weights:  36%|###6      | 112/310 [00:00<00:00, 335.55it/s]Loading weights:  47%|####7     | 146/310 [00:00<00:00, 307.52it/s]Loading weights:  57%|#####7    | 178/310 [00:00<00:00, 302.95it/s]Loading weights: 100%|##########| 310/310 [00:00<00:00, 491.66it/s]
+模型: Qwen3BiEncoder  总参数 595.78M  可训练 595.78M (100.0%)
+{
+  "accuracy": 0.6946,
+  "f1_weighted": 0.6985,
+  "f1_pos": 0.532,
+  "auc": 0.7374,
+  "threshold": 0.81,
+  "sim_pos_mean": 0.8116,
+  "sim_neg_mean": 0.7375,
+  "sim_pos_median": 0.8191,
+  "sim_neg_median": 0.746,
+  "separation": 0.0731,
+  "n": 4316,
+  "peak_gpu_mb": 1763.3
+}
+  图表已保存 → F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\outputs\figures\zeroshot_qwen3_e1_query_sim_dist.png

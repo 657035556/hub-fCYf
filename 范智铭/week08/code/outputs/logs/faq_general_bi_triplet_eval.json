@@ -1,0 +1,46 @@
+{
+  "method": "faq_general_bi_triplet",
+  "argv": [
+    "code\\faq\\eval_faq.py",
+    "--domain",
+    "general",
+    "--method",
+    "bi_triplet",
+    "--topk",
+    "10"
+  ],
+  "args": {
+    "domain": "general",
+    "method": "bi_triplet",
+    "topk": 10,
+    "max_length": 128,
+    "ce_batch": 64,
+    "reuse_index": 0
+  },
+  "env": {
+    "python": "3.12.7",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "time": "2026-12-01 22:17:10",
+    "torch": "2.11.0+cu128",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 3060 Ti",
+    "transformers": "5.24.1"
+  },
+  "runtime_s": 10.62,
+  "metrics": {
+    "recall@1": 0.8083,
+    "recall@5": 0.9667,
+    "recall@10": 0.9861,
+    "mrr@10": 0.8798,
+    "top1_acc": 0.8083,
+    "n": 360,
+    "threshold": 0.35,
+    "gold_score_passed": 0.9583,
+    "false_hit_rate": 0.275,
+    "null_n": 40,
+    "ms_encode_per_query": 2.272,
+    "ms_search_per_query": 0.001,
+    "lib_size": 120,
+    "peak_gpu_mb": 1345.7
+  }
+}

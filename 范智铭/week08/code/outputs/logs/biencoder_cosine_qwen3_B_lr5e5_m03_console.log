@@ -1,0 +1,14 @@
+设备 cuda  基座 Qwen3-Embedding-0.6B
+loss=cosine  epochs=1  bs=16  len=64  lr=5e-05  lora_r=16
+训练 5000 对 / 验证 4316 对
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]Loading weights:  10%|#         | 31/310 [00:00<00:00, 303.26it/s]Loading weights:  21%|##1       | 66/310 [00:00<00:00, 309.29it/s]Loading weights:  33%|###3      | 103/310 [00:00<00:00, 334.78it/s]Loading weights:  44%|####4     | 137/310 [00:00<00:00, 329.51it/s]Loading weights:  55%|#####5    | 171/310 [00:00<00:00, 320.06it/s]Loading weights:  69%|######9   | 215/310 [00:00<00:00, 357.92it/s]Loading weights: 100%|##########| 310/310 [00:00<00:00, 457.76it/s]
+模型: Qwen3BiEncoder  总参数 605.87M  可训练 10.09M (1.666%)
+可训练参数: 10092544
+总步数 156
+Epoch 1/1 | loss=0.2743 | acc=0.7120 f1w=0.7122 f1pos=0.5367 auc=0.7546 thr=0.80 | 240s
+  ✓ 最优 adapter 已保存 → F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\outputs\checkpoints\biencoder_cosine_qwen3_B_lr5e5_m03_lora
+
+加载最优 adapter 复评…
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]Loading weights:  11%|#         | 33/310 [00:00<00:00, 313.51it/s]Loading weights:  21%|##        | 65/310 [00:00<00:00, 313.14it/s]Loading weights:  33%|###2      | 102/310 [00:00<00:00, 332.95it/s]Loading weights:  44%|####3     | 136/310 [00:00<00:00, 309.04it/s]Loading weights:  55%|#####5    | 171/310 [00:00<00:00, 318.26it/s]Loading weights:  67%|######7   | 208/310 [00:00<00:00, 332.45it/s]Loading weights: 100%|##########| 310/310 [00:00<00:00, 427.92it/s]
+最优 epoch=1 thr=0.80 | acc=0.7120 f1w=0.7122 f1pos=0.5367 auc=0.7546
+  图表已保存 → F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\outputs\figures\biencoder_cosine_qwen3_B_lr5e5_m03_sim_dist.png

@@ -1,0 +1,185 @@
+﻿
+>>> faq_general_triplet
+python.exe : W1201 22:17:02.372000 1596 torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are 
+currently not supported in Windows or MacOs.
+所在位置 行:5 字符: 77
++ ...  $n" | Out-File $log -Append -Encoding UTF8; & python @a *>&1 | Out-F ...
++                                                  ~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (W1201 22:17:02....ndows or MacOs.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[general] 库 120 条  query 400 条（有正解 360 / 库外 40）
+
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]
+Loading weights:  11%|#1        | 35/310 [00:00<00:00, 324.69it/s]
+Loading weights:  24%|##3       | 74/310 [00:00<00:00, 358.30it/s]
+Loading weights:  37%|###7      | 116/310 [00:00<00:00, 379.29it/s]
+Loading weights:  51%|#####     | 158/310 [00:00<00:00, 386.93it/s]
+Loading weights:  65%|######4   | 201/310 [00:00<00:00, 389.43it/s]
+Loading weights:  77%|#######7  | 240/310 [00:00<00:00, 374.61it/s]
+Loading weights: 100%|##########| 310/310 [00:00<00:00, 441.30it/s]
+encoder = biencoder_triplet_qwen3_lora
+建库完成 120 条  shape=(120, 1024)  用时 1.0s
+{
+  "recall@1": 0.8083,
+  "recall@5": 0.9667,
+  "recall@10": 0.9861,
+  "mrr@10": 0.8798,
+  "top1_acc": 0.8083,
+  "n": 360,
+  "threshold": 0.35,
+  "gold_score_passed": 0.9583,
+  "false_hit_rate": 0.275,
+  "null_n": 40,
+  "ms_encode_per_query": 2.272,
+  "ms_search_per_query": 0.001,
+  "lib_size": 120,
+  "peak_gpu_mb": 1345.7
+}
+[log] 评测结果 → outputs\logs\faq_general_bi_triplet_eval.json
+[log] 控制台日志 → outputs\logs\faq_general_bi_triplet_console.log
+<<< faq_general_triplet exit=0
+>>> faq_general_cross
+python.exe : W1201 22:17:20.318000 7048 torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are 
+currently not supported in Windows or MacOs.
+所在位置 行:5 字符: 77
++ ...  $n" | Out-File $log -Append -Encoding UTF8; & python @a *>&1 | Out-F ...
++                                                  ~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (W1201 22:17:20....ndows or MacOs.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[general] 库 120 条  query 400 条（有正解 360 / 库外 40）
+
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]
+Loading weights:  11%|#         | 33/310 [00:00<00:00, 324.29it/s]
+Loading weights:  21%|##1       | 66/310 [00:00<00:00, 321.63it/s]
+Loading weights:  33%|###2      | 102/310 [00:00<00:00, 334.79it/s]
+Loading weights:  44%|####3     | 136/310 [00:00<00:00, 329.45it/s]
+Loading weights:  55%|#####4    | 169/310 [00:00<00:00, 323.73it/s]
+Loading weights:  65%|######5   | 202/310 [00:00<00:00, 324.46it/s]
+Loading weights: 100%|##########| 310/310 [00:00<00:00, 447.30it/s]
+encoder = biencoder_infonce_qwen3_lora
+建库完成 120 条  shape=(120, 1024)  用时 0.6s
+
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]
+Loading weights:  16%|#5        | 49/310 [00:00<00:00, 419.40it/s]
+Loading weights:  29%|##9       | 91/310 [00:00<00:00, 353.71it/s]
+Loading weights:  43%|####2     | 132/310 [00:00<00:00, 373.44it/s]
+Loading weights:  55%|#####4    | 170/310 [00:00<00:00, 354.86it/s]
+Loading weights:  66%|######6   | 206/310 [00:00<00:00, 350.92it/s]
+Loading weights:  78%|#######8  | 242/310 [00:00<00:00, 352.76it/s]
+Loading weights: 100%|##########| 310/310 [00:00<00:00, 453.70it/s]
+精排 4000 对（400 query × top10）
+CrossEncoder 精排用时 132.0 ms/query
+{
+  "recall@1": 0.7222,
+  "recall@5": 0.9417,
+  "recall@10": 0.9833,
+  "mrr@10": 0.8165,
+  "top1_acc": 0.7222,
+  "n": 360,
+  "threshold": 0.03,
+  "gold_score_passed": 0.9222,
+  "false_hit_rate": 0.475,
+  "null_n": 40,
+  "ms_encode_per_query": 2.06,
+  "ms_search_per_query": 131.991,
+  "lib_size": 120,
+  "peak_gpu_mb": 3645.9
+}
+[log] 评测结果 → outputs\logs\faq_general_bi_cross_eval.json
+[log] 控制台日志 → outputs\logs\faq_general_bi_cross_console.log
+<<< faq_general_cross exit=0
+>>> faq_finance_cross
+python.exe : W1201 22:18:32.769000 13244 torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are
+ currently not supported in Windows or MacOs.
+所在位置 行:5 字符: 77
++ ...  $n" | Out-File $log -Append -Encoding UTF8; & python @a *>&1 | Out-F ...
++                                                  ~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (W1201 22:18:32....ndows or MacOs.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[finance] 库 120 条  query 400 条（有正解 360 / 库外 40）
+
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]
+Loading weights:   9%|9         | 29/310 [00:00<00:01, 269.41it/s]
+Loading weights:  21%|##1       | 66/310 [00:00<00:00, 317.64it/s]
+Loading weights:  35%|###5      | 110/310 [00:00<00:00, 350.27it/s]
+Loading weights:  60%|######    | 187/310 [00:00<00:00, 497.83it/s]
+Loading weights:  77%|#######6  | 238/310 [00:00<00:00, 446.15it/s]
+Loading weights:  92%|#########1| 284/310 [00:00<00:00, 401.57it/s]
+Loading weights: 100%|##########| 310/310 [00:00<00:00, 437.03it/s]
+encoder = biencoder_infonce_qwen3_lora
+建库完成 120 条  shape=(120, 1024)  用时 0.6s
+
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]
+Loading weights:  12%|#2        | 38/310 [00:00<00:00, 374.61it/s]
+Loading weights:  25%|##4       | 76/310 [00:00<00:00, 342.28it/s]
+Loading weights:  36%|###5      | 111/310 [00:00<00:00, 253.98it/s]
+Loading weights:  45%|####4     | 139/310 [00:00<00:00, 259.43it/s]
+Loading weights:  56%|#####6    | 174/310 [00:00<00:00, 284.27it/s]
+Loading weights:  67%|######7   | 208/310 [00:00<00:00, 299.52it/s]
+Loading weights: 100%|##########| 310/310 [00:00<00:00, 399.01it/s]
+精排 4000 对（400 query × top10）
+CrossEncoder 精排用时 131.9 ms/query
+{
+  "recall@1": 0.6222,
+  "recall@5": 0.8972,
+  "recall@10": 0.9722,
+  "mrr@10": 0.7434,
+  "top1_acc": 0.6222,
+  "n": 360,
+  "threshold": 0.03,
+  "gold_score_passed": 0.8694,
+  "false_hit_rate": 0.525,
+  "null_n": 40,
+  "ms_encode_per_query": 3.109,
+  "ms_search_per_query": 131.922,
+  "lib_size": 120,
+  "peak_gpu_mb": 3645.9
+}
+[log] 评测结果 → outputs\logs\faq_finance_bi_cross_eval.json
+[log] 控制台日志 → outputs\logs\faq_finance_bi_cross_console.log
+<<< faq_finance_cross exit=0
+>>> faq_finance_infonce
+python.exe : W1201 22:19:46.297000 11488 torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are
+ currently not supported in Windows or MacOs.
+所在位置 行:5 字符: 77
++ ...  $n" | Out-File $log -Append -Encoding UTF8; & python @a *>&1 | Out-F ...
++                                                  ~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (W1201 22:19:46....ndows or MacOs.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[finance] 库 120 条  query 400 条（有正解 360 / 库外 40）
+
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]
+Loading weights:  15%|#5        | 47/310 [00:00<00:00, 468.67it/s]
+Loading weights:  30%|###       | 94/310 [00:00<00:00, 385.64it/s]
+Loading weights:  43%|####3     | 134/310 [00:00<00:00, 347.60it/s]
+Loading weights:  57%|#####6    | 176/310 [00:00<00:00, 367.52it/s]
+Loading weights:  71%|#######   | 220/310 [00:00<00:00, 389.36it/s]
+Loading weights: 100%|##########| 310/310 [00:00<00:00, 472.08it/s]
+encoder = biencoder_infonce_qwen3_lora
+建库完成 120 条  shape=(120, 1024)  用时 0.6s
+{
+  "recall@1": 0.7167,
+  "recall@5": 0.9306,
+  "recall@10": 0.9722,
+  "mrr@10": 0.8083,
+  "top1_acc": 0.7167,
+  "n": 360,
+  "threshold": 0.42,
+  "gold_score_passed": 0.8889,
+  "false_hit_rate": 0.55,
+  "null_n": 40,
+  "ms_encode_per_query": 1.898,
+  "ms_search_per_query": 0.002,
+  "lib_size": 120,
+  "peak_gpu_mb": 1327.2
+}
+[log] 评测结果 → outputs\logs\faq_finance_bi_infonce_eval.json
+[log] 控制台日志 → outputs\logs\faq_finance_bi_infonce_console.log
+<<< faq_finance_infonce exit=0
+>>> summarize
+已写出 F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\outputs\SUMMARY.md（11 训练 / 15 评测）
+<<< summarize exit=0

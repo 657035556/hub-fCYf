@@ -1,0 +1,8 @@
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]Loading weights:  14%|#3        | 42/310 [00:00<00:00, 412.41it/s]Loading weights:  27%|##7       | 85/310 [00:00<00:00, 418.08it/s]Loading weights:  42%|####1     | 129/310 [00:00<00:00, 417.70it/s]Loading weights:  55%|#####5    | 171/310 [00:00<00:00, 393.08it/s]Loading weights:  70%|#######   | 217/310 [00:00<00:00, 415.61it/s]Loading weights:  84%|########3 | 259/310 [00:00<00:00, 410.67it/s]Loading weights: 100%|##########| 310/310 [00:00<00:00, 470.77it/s]
+{
+  "accuracy": 0.6855,
+  "f1_weighted": 0.6681,
+  "f1_pos": 0.5962,
+  "n": 8620,
+  "peak_gpu_mb": 1826.3
+}

@@ -1,0 +1,46 @@
+{
+  "method": "faq_general_bi_cross",
+  "argv": [
+    "code\\faq\\eval_faq.py",
+    "--domain",
+    "general",
+    "--method",
+    "bi_cross",
+    "--topk",
+    "10"
+  ],
+  "args": {
+    "domain": "general",
+    "method": "bi_cross",
+    "topk": 10,
+    "max_length": 128,
+    "ce_batch": 64,
+    "reuse_index": 0
+  },
+  "env": {
+    "python": "3.12.7",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "time": "2026-12-01 22:18:22",
+    "torch": "2.11.0+cu128",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 3060 Ti",
+    "transformers": "5.24.1"
+  },
+  "runtime_s": 64.86,
+  "metrics": {
+    "recall@1": 0.7222,
+    "recall@5": 0.9417,
+    "recall@10": 0.9833,
+    "mrr@10": 0.8165,
+    "top1_acc": 0.7222,
+    "n": 360,
+    "threshold": 0.03,
+    "gold_score_passed": 0.9222,
+    "false_hit_rate": 0.475,
+    "null_n": 40,
+    "ms_encode_per_query": 2.06,
+    "ms_search_per_query": 131.991,
+    "lib_size": 120,
+    "peak_gpu_mb": 3645.9
+  }
+}

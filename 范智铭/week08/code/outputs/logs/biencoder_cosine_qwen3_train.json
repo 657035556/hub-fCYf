@@ -1,0 +1,58 @@
+{
+  "method": "biencoder_cosine_qwen3",
+  "argv": [
+    "code\\biencoder\\train_qwen3.py",
+    "--loss",
+    "cosine",
+    "--epochs",
+    "3"
+  ],
+  "args": {
+    "loss": "cosine",
+    "model_dir": "",
+    "init_adapter": "",
+    "train_file": "afqmc/train.jsonl",
+    "val_file": "afqmc/validation.jsonl",
+    "max_length": 64,
+    "batch_size": 16,
+    "epochs": 3,
+    "lr": 0.0002,
+    "lora_r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "margin": 0.3,
+    "grad_accum": 2,
+    "balance_train": 0,
+    "grad_ckpt": 0,
+    "num_workers": 0,
+    "log_every": 50,
+    "tag": "",
+    "seed": 42
+  },
+  "env": {
+    "python": "3.12.7",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "time": "2026-12-01 18:36:20",
+    "torch": "2.11.0+cu128",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 3060 Ti",
+    "transformers": "5.24.1"
+  },
+  "params": 10092544,
+  "log_every": 50,
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 0.227174,
+      "epoch_time_s": 1295.4,
+      "val_acc": 0.693698,
+      "val_f1_weighted": 0.689226,
+      "val_f1_pos": 0.481162,
+      "threshold": 0.45,
+      "auc": 0.7107,
+      "lr": 0.0001481353591160221
+    }
+  ],
+  "total_elapsed_s": 1298.1,
+  "finished": false
+}

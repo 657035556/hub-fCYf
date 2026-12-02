@@ -1,0 +1,18 @@
+设备 cuda  基座 Qwen3-Embedding-0.6B
+loss=triplet  epochs=3  bs=16  len=64  lr=0.0002  lora_r=16
+训练 10000 对 / 验证 8620 对
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]Loading weights:  14%|#3        | 43/310 [00:00<00:00, 418.19it/s]Loading weights:  27%|##7       | 85/310 [00:00<00:00, 340.86it/s]Loading weights:  39%|###9      | 121/310 [00:00<00:00, 344.39it/s]Loading weights:  65%|######4   | 200/310 [00:00<00:00, 490.90it/s]Loading weights:  81%|########  | 250/310 [00:00<00:00, 394.52it/s]Loading weights: 100%|##########| 310/310 [00:00<00:00, 450.27it/s]
+从已有 adapter 继续训：F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\outputs\checkpoints\biencoder_triplet_qwen3_s1_lcqmc_lora
+可训练参数: 10092544
+总步数 466
+Epoch 1/3 | loss=0.1304 | acc=0.7882 f1w=0.7880 f1pos=0.7947 auc=0.8670 thr=0.54 | 304s
+  ✓ 最优 adapter 已保存 → F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\outputs\checkpoints\biencoder_triplet_qwen3_s2_bq_lora
+Epoch 2/3 | loss=0.0931 | acc=0.7948 f1w=0.7947 f1pos=0.7926 auc=0.8770 thr=0.57 | 304s
+  ✓ 最优 adapter 已保存 → F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\outputs\checkpoints\biencoder_triplet_qwen3_s2_bq_lora
+Epoch 3/3 | loss=0.0799 | acc=0.7981 f1w=0.7974 f1pos=0.8098 auc=0.8777 thr=0.46 | 305s
+  ✓ 最优 adapter 已保存 → F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\outputs\checkpoints\biencoder_triplet_qwen3_s2_bq_lora
+
+加载最优 adapter 复评…
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]Loading weights:   9%|9         | 29/310 [00:00<00:01, 268.85it/s]Loading weights:  20%|##        | 62/310 [00:00<00:00, 297.18it/s]Loading weights:  30%|##9       | 92/310 [00:00<00:00, 289.70it/s]Loading weights:  41%|####      | 127/310 [00:00<00:00, 309.46it/s]Loading weights:  51%|#####1    | 159/310 [00:00<00:00, 302.81it/s]Loading weights:  61%|######1   | 190/310 [00:00<00:00, 301.48it/s]Loading weights: 100%|##########| 310/310 [00:00<00:00, 443.26it/s]
+最优 epoch=3 thr=0.46 | acc=0.7981 f1w=0.7974 f1pos=0.8098 auc=0.8777
+  图表已保存 → F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\outputs\figures\biencoder_triplet_qwen3_s2_bq_sim_dist.png

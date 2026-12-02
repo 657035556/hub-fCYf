@@ -1,0 +1,81 @@
+{
+  "method": "biencoder_cosine_qwen3_fixchk",
+  "argv": [
+    "code\\biencoder\\train_qwen3.py",
+    "--loss",
+    "cosine",
+    "--balance_train",
+    "1250",
+    "--epochs",
+    "2",
+    "--log_every",
+    "20",
+    "--tag",
+    "fixchk"
+  ],
+  "args": {
+    "loss": "cosine",
+    "model_dir": "",
+    "init_adapter": "",
+    "train_file": "afqmc/train.jsonl",
+    "val_file": "afqmc/validation.jsonl",
+    "max_length": 64,
+    "batch_size": 16,
+    "epochs": 2,
+    "lr": 0.0002,
+    "lora_r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "margin": 0.3,
+    "grad_accum": 2,
+    "balance_train": 1250,
+    "grad_ckpt": 0,
+    "num_workers": 0,
+    "log_every": 20,
+    "tag": "fixchk",
+    "seed": 42
+  },
+  "env": {
+    "python": "3.12.7",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "time": "2026-12-01 18:14:18",
+    "torch": "2.11.0+cu128",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 3060 Ti",
+    "transformers": "5.24.1"
+  },
+  "params": 10092544,
+  "log_every": 20,
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 0.274456,
+      "epoch_time_s": 155.0,
+      "val_acc": 0.696478,
+      "val_f1_weighted": 0.704204,
+      "val_f1_pos": 0.563915,
+      "threshold": 0.78,
+      "auc": 0.7433,
+      "lr": 0.00011063829787234043
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.208234,
+      "epoch_time_s": 157.4,
+      "val_acc": 0.705514,
+      "val_f1_weighted": 0.704423,
+      "val_f1_pos": 0.518743,
+      "threshold": 0.82,
+      "auc": 0.7446,
+      "lr": 0.0
+    }
+  ],
+  "total_elapsed_s": 392.0,
+  "finished": true,
+  "train_elapsed_s": 312.4,
+  "best_epoch": 2,
+  "best_val_f1": 0.7044,
+  "threshold": 0.82,
+  "adapter": "F:\\八斗AI学习\\2026下半年正课\\作业\\hub-fCYf\\范智铭\\week08\\code\\outputs\\checkpoints\\biencoder_cosine_qwen3_fixchk_lora",
+  "peak_gpu_mb": 6257.7
+}

@@ -1,0 +1,129 @@
+﻿
+>>> E6_cascade_1500
+python.exe : W1201 22:01:53.837000 5840 torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are 
+currently not supported in Windows or MacOs.
+所在位置 行:5 字符: 87
++ ... -File $log -Append -Encoding UTF8; ">>> $n"; & python @a *>&1 | Out-F ...
++                                                  ~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (W1201 22:01:53....ndows or MacOs.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+库 1498 条（sentence2 去重）  query 1500 条
+
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]
+Loading weights:  15%|█▌        | 47/310 [00:00<00:00, 448.55it/s]
+Loading weights:  30%|██▉       | 92/310 [00:00<00:00, 354.39it/s]
+Loading weights:  43%|████▎     | 133/310 [00:00<00:00, 372.11it/s]
+Loading weights:  55%|█████▌    | 172/310 [00:00<00:00, 360.03it/s]
+Loading weights:  68%|██████▊   | 210/310 [00:00<00:00, 364.63it/s]
+Loading weights:  80%|████████  | 249/310 [00:00<00:00, 369.99it/s]
+Loading weights: 100%|██████████| 310/310 [00:00<00:00, 427.87it/s]
+
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]
+Loading weights:  11%|█▏        | 35/310 [00:00<00:00, 348.95it/s]
+Loading weights:  25%|██▌       | 78/310 [00:00<00:00, 342.49it/s]
+Loading weights:  38%|███▊      | 119/310 [00:00<00:00, 351.87it/s]
+Loading weights:  50%|█████     | 156/310 [00:00<00:00, 352.31it/s]
+Loading weights:  62%|██████▏   | 192/310 [00:00<00:00, 346.35it/s]
+Loading weights:  73%|███████▎  | 227/310 [00:00<00:00, 327.86it/s]
+Loading weights: 100%|██████████| 310/310 [00:00<00:00, 409.69it/s]
+双塔编码 2998 句  9.9s
+双塔 Top-1 命中率: 0.2293
+K= 10  双塔 R@10=0.6907  级联 Top-1=0.1447  （双塔 0.2293 → +-0.0847）  CE 132.0 ms/query
+K= 20  双塔 R@20=0.8060  级联 Top-1=0.1280  （双塔 0.2293 → +-0.1013）  CE 264.4 ms/query
+{
+  "lib_size": 1498,
+  "n_query": 1500,
+  "bi_top1": 0.2293,
+  "cascade": {
+    "10": {
+      "recall_at_k": 0.6907,
+      "ce_top1": 0.1447,
+      "ce_calls_per_query": 10,
+      "ce_time_s": 198.0,
+      "ms_ce_per_query": 132.02
+    },
+    "20": {
+      "recall_at_k": 0.806,
+      "ce_top1": 0.128,
+      "ce_calls_per_query": 20,
+      "ce_time_s": 396.6,
+      "ms_ce_per_query": 264.41
+    }
+  },
+  "peak_gpu_mb": 3644.1
+}
+[log] 评测结果 → outputs\logs\cascade_validation_eval.json
+[log] 控制台日志 → outputs\logs\cascade_validation_console.log
+<<< E6_cascade_1500 exit=0
+>>> E7_general_triplet
+python.exe : Traceback (most recent call last):
+所在位置 行:5 字符: 87
++ ... -File $log -Append -Encoding UTF8; ">>> $n"; & python @a *>&1 | Out-F ...
++                                                  ~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\faq\eval_faq.py", line 229, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\faq\eval_faq.py", line 128, in main
+    data = json.load(open(FAQ_DIR / f"faq_{args.domain}.json", encoding="utf-8"))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'F:\\八斗AI学习\\2026下半年正课\\作业\\hub-fCYf\\范智铭\\week08\\code\\data\\
+faq\\faq_general.json'
+<<< E7_general_triplet exit=1
+>>> E7_general_cross
+python.exe : Traceback (most recent call last):
+所在位置 行:5 字符: 87
++ ... -File $log -Append -Encoding UTF8; ">>> $n"; & python @a *>&1 | Out-F ...
++                                                  ~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\faq\eval_faq.py", line 229, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\faq\eval_faq.py", line 128, in main
+    data = json.load(open(FAQ_DIR / f"faq_{args.domain}.json", encoding="utf-8"))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'F:\\八斗AI学习\\2026下半年正课\\作业\\hub-fCYf\\范智铭\\week08\\code\\data\\
+faq\\faq_general.json'
+<<< E7_general_cross exit=1
+>>> E7_finance_triplet
+python.exe : Traceback (most recent call last):
+所在位置 行:5 字符: 87
++ ... -File $log -Append -Encoding UTF8; ">>> $n"; & python @a *>&1 | Out-F ...
++                                                  ~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\faq\eval_faq.py", line 229, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\faq\eval_faq.py", line 128, in main
+    data = json.load(open(FAQ_DIR / f"faq_{args.domain}.json", encoding="utf-8"))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'F:\\八斗AI学习\\2026下半年正课\\作业\\hub-fCYf\\范智铭\\week08\\code\\data\\
+faq\\faq_finance.json'
+<<< E7_finance_triplet exit=1
+>>> E7_finance_cross
+python.exe : Traceback (most recent call last):
+所在位置 行:5 字符: 87
++ ... -File $log -Append -Encoding UTF8; ">>> $n"; & python @a *>&1 | Out-F ...
++                                                  ~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\faq\eval_faq.py", line 229, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\faq\eval_faq.py", line 128, in main
+    data = json.load(open(FAQ_DIR / f"faq_{args.domain}.json", encoding="utf-8"))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'F:\\八斗AI学习\\2026下半年正课\\作业\\hub-fCYf\\范智铭\\week08\\code\\data\\
+faq\\faq_finance.json'
+<<< E7_finance_cross exit=1
+>>> summarize
+已写出 F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\outputs\SUMMARY.md（11 训练 / 10 评测）
+<<< summarize exit=0

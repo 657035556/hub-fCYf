@@ -1,0 +1,78 @@
+设备 cuda  基座 Qwen3-Embedding-0.6B
+loss=cosine  epochs=1  bs=32  len=64  lr=0.0002  lora_r=16
+训练 400 对 / 验证 4316 对
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]Loading weights:  14%|#3        | 42/310 [00:00<00:00, 380.47it/s]Loading weights:  26%|##6       | 81/310 [00:00<00:00, 364.60it/s]Loading weights:  38%|###8      | 118/310 [00:00<00:00, 358.62it/s]Loading weights:  62%|######2   | 193/310 [00:00<00:00, 503.61it/s]Loading weights:  79%|#######8  | 244/310 [00:00<00:00, 407.30it/s]Loading weights: 100%|##########| 310/310 [00:00<00:00, 476.32it/s]
+模型: Qwen3BiEncoder  总参数 605.87M  可训练 10.09M (1.666%)
+可训练参数: 10092544
+总步数 12
+Epoch 1/1 | loss=0.2983 | acc=0.7081 f1w=0.7060 f1pos=0.5176 auc=0.7545 thr=0.74 | 33s
+  ✓ 最优 adapter 已保存 → F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\outputs\checkpoints\biencoder_cosine_qwen3_smoke_lora
+
+加载最优 adapter 复评…
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]Loading weights:  14%|#3        | 42/310 [00:00<00:00, 404.61it/s]Loading weights:  27%|##6       | 83/310 [00:00<00:00, 381.75it/s]Loading weights:  39%|###9      | 122/310 [00:00<00:00, 319.27it/s]Loading weights:  50%|#####     | 155/310 [00:00<00:00, 294.98it/s]Loading weights:  60%|######    | 186/310 [00:00<00:00, 294.33it/s]Loading weights:  70%|######9   | 216/310 [00:00<00:00, 274.67it/s]Loading weights: 100%|##########| 310/310 [00:00<00:00, 378.47it/s]
+最优 epoch=1 thr=0.74 | acc=0.7081 f1w=0.7060 f1pos=0.5176 auc=0.7545
+F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\common\metrics.py:184: UserWarning: Glyph 20313 (\N{CJK UNIFIED IDEOGRAPH-4F59}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\common\metrics.py:184: UserWarning: Glyph 24358 (\N{CJK UNIFIED IDEOGRAPH-5F26}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\common\metrics.py:184: UserWarning: Glyph 30456 (\N{CJK UNIFIED IDEOGRAPH-76F8}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\common\metrics.py:184: UserWarning: Glyph 20284 (\N{CJK UNIFIED IDEOGRAPH-4F3C}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\common\metrics.py:184: UserWarning: Glyph 24230 (\N{CJK UNIFIED IDEOGRAPH-5EA6}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\common\metrics.py:184: UserWarning: Glyph 23494 (\N{CJK UNIFIED IDEOGRAPH-5BC6}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\common\metrics.py:184: UserWarning: Glyph 20998 (\N{CJK UNIFIED IDEOGRAPH-5206}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\common\metrics.py:184: UserWarning: Glyph 24067 (\N{CJK UNIFIED IDEOGRAPH-5E03}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\common\metrics.py:184: UserWarning: Glyph 27491 (\N{CJK UNIFIED IDEOGRAPH-6B63}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\common\metrics.py:184: UserWarning: Glyph 26679 (\N{CJK UNIFIED IDEOGRAPH-6837}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\common\metrics.py:184: UserWarning: Glyph 26412 (\N{CJK UNIFIED IDEOGRAPH-672C}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\common\metrics.py:184: UserWarning: Glyph 36127 (\N{CJK UNIFIED IDEOGRAPH-8D1F}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\common\metrics.py:184: UserWarning: Glyph 26368 (\N{CJK UNIFIED IDEOGRAPH-6700}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\common\metrics.py:184: UserWarning: Glyph 20248 (\N{CJK UNIFIED IDEOGRAPH-4F18}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\common\metrics.py:184: UserWarning: Glyph 38408 (\N{CJK UNIFIED IDEOGRAPH-9608}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\common\metrics.py:184: UserWarning: Glyph 20540 (\N{CJK UNIFIED IDEOGRAPH-503C}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\common\metrics.py:188: UserWarning: Glyph 23494 (\N{CJK UNIFIED IDEOGRAPH-5BC6}) missing from font(s) DejaVu Sans.
+  fig.savefig(save_path, dpi=150)
+F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\common\metrics.py:188: UserWarning: Glyph 24230 (\N{CJK UNIFIED IDEOGRAPH-5EA6}) missing from font(s) DejaVu Sans.
+  fig.savefig(save_path, dpi=150)
+F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\common\metrics.py:188: UserWarning: Glyph 30456 (\N{CJK UNIFIED IDEOGRAPH-76F8}) missing from font(s) DejaVu Sans.
+  fig.savefig(save_path, dpi=150)
+F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\common\metrics.py:188: UserWarning: Glyph 20284 (\N{CJK UNIFIED IDEOGRAPH-4F3C}) missing from font(s) DejaVu Sans.
+  fig.savefig(save_path, dpi=150)
+F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\common\metrics.py:188: UserWarning: Glyph 20998 (\N{CJK UNIFIED IDEOGRAPH-5206}) missing from font(s) DejaVu Sans.
+  fig.savefig(save_path, dpi=150)
+F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\common\metrics.py:188: UserWarning: Glyph 24067 (\N{CJK UNIFIED IDEOGRAPH-5E03}) missing from font(s) DejaVu Sans.
+  fig.savefig(save_path, dpi=150)
+F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\common\metrics.py:188: UserWarning: Glyph 20313 (\N{CJK UNIFIED IDEOGRAPH-4F59}) missing from font(s) DejaVu Sans.
+  fig.savefig(save_path, dpi=150)
+F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\common\metrics.py:188: UserWarning: Glyph 24358 (\N{CJK UNIFIED IDEOGRAPH-5F26}) missing from font(s) DejaVu Sans.
+  fig.savefig(save_path, dpi=150)
+F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\common\metrics.py:188: UserWarning: Glyph 27491 (\N{CJK UNIFIED IDEOGRAPH-6B63}) missing from font(s) DejaVu Sans.
+  fig.savefig(save_path, dpi=150)
+F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\common\metrics.py:188: UserWarning: Glyph 26679 (\N{CJK UNIFIED IDEOGRAPH-6837}) missing from font(s) DejaVu Sans.
+  fig.savefig(save_path, dpi=150)
+F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\common\metrics.py:188: UserWarning: Glyph 26412 (\N{CJK UNIFIED IDEOGRAPH-672C}) missing from font(s) DejaVu Sans.
+  fig.savefig(save_path, dpi=150)
+F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\common\metrics.py:188: UserWarning: Glyph 36127 (\N{CJK UNIFIED IDEOGRAPH-8D1F}) missing from font(s) DejaVu Sans.
+  fig.savefig(save_path, dpi=150)
+F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\common\metrics.py:188: UserWarning: Glyph 26368 (\N{CJK UNIFIED IDEOGRAPH-6700}) missing from font(s) DejaVu Sans.
+  fig.savefig(save_path, dpi=150)
+F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\common\metrics.py:188: UserWarning: Glyph 20248 (\N{CJK UNIFIED IDEOGRAPH-4F18}) missing from font(s) DejaVu Sans.
+  fig.savefig(save_path, dpi=150)
+F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\common\metrics.py:188: UserWarning: Glyph 38408 (\N{CJK UNIFIED IDEOGRAPH-9608}) missing from font(s) DejaVu Sans.
+  fig.savefig(save_path, dpi=150)
+F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\common\metrics.py:188: UserWarning: Glyph 20540 (\N{CJK UNIFIED IDEOGRAPH-503C}) missing from font(s) DejaVu Sans.
+  fig.savefig(save_path, dpi=150)
+  图表已保存 → F:\八斗AI学习\2026下半年正课\作业\hub-fCYf\范智铭\week08\code\outputs\figures\biencoder_cosine_qwen3_smoke_sim_dist.png

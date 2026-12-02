@@ -1,0 +1,22 @@
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]Loading weights:   9%|9         | 29/310 [00:00<00:01, 269.41it/s]Loading weights:  21%|##1       | 66/310 [00:00<00:00, 317.64it/s]Loading weights:  35%|###5      | 110/310 [00:00<00:00, 350.27it/s]Loading weights:  60%|######    | 187/310 [00:00<00:00, 497.83it/s]Loading weights:  77%|#######6  | 238/310 [00:00<00:00, 446.15it/s]Loading weights:  92%|#########1| 284/310 [00:00<00:00, 401.57it/s]Loading weights: 100%|##########| 310/310 [00:00<00:00, 437.03it/s]
+encoder = biencoder_infonce_qwen3_lora
+建库完成 120 条  shape=(120, 1024)  用时 0.6s
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]Loading weights:  12%|#2        | 38/310 [00:00<00:00, 374.61it/s]Loading weights:  25%|##4       | 76/310 [00:00<00:00, 342.28it/s]Loading weights:  36%|###5      | 111/310 [00:00<00:00, 253.98it/s]Loading weights:  45%|####4     | 139/310 [00:00<00:00, 259.43it/s]Loading weights:  56%|#####6    | 174/310 [00:00<00:00, 284.27it/s]Loading weights:  67%|######7   | 208/310 [00:00<00:00, 299.52it/s]Loading weights: 100%|##########| 310/310 [00:00<00:00, 399.01it/s]
+精排 4000 对（400 query × top10）
+CrossEncoder 精排用时 131.9 ms/query
+{
+  "recall@1": 0.6222,
+  "recall@5": 0.8972,
+  "recall@10": 0.9722,
+  "mrr@10": 0.7434,
+  "top1_acc": 0.6222,
+  "n": 360,
+  "threshold": 0.03,
+  "gold_score_passed": 0.8694,
+  "false_hit_rate": 0.525,
+  "null_n": 40,
+  "ms_encode_per_query": 3.109,
+  "ms_search_per_query": 131.922,
+  "lib_size": 120,
+  "peak_gpu_mb": 3645.9
+}
